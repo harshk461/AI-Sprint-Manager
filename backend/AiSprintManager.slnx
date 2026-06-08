@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AiSprintManager.Api/AiSprintManager.Api.csproj" />
+    <Project Path="src/AiSprintManager.Application/AiSprintManager.Application.csproj" />
+    <Project Path="src/AiSprintManager.Domain/AiSprintManager.Domain.csproj" />
+    <Project Path="src/AiSprintManager.Infrastructure/AiSprintManager.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AiSprintManager.IntegrationTests/AiSprintManager.IntegrationTests.csproj" />
+    <Project Path="tests/AiSprintManager.UnitTests/AiSprintManager.UnitTests.csproj" />
+  </Folder>
+</Solution>
